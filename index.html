@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="welcomescreen">
+            <header>
+                <h1>WELCOME TO QUIZ SHOW🎇</h1>
+                <h2>TRY TO SCORE MAX POINTS</h2>
+
+            </header>
+            <section>
+                How to play??
+                <div>
+                    <p>🔴You would be given few question</p>
+                    <p>🔴Each question have 4 options</p>
+                    <p>🔴Choose the correct option and score max points</p>
+                </div>
+            </section>
+            <section>Start the quiz
+                <br>
+                <input type="checkbox" name="accept" id="conditions">
+                <label for="conditions">I have read the conditions.</label>
+                <br>
+                <input type="checkbox" name="accept" id="accept">
+                <label for="accept">I willing to play this quiz.</label>
+                <br>
+                <label for="">Select the max no. of question
+                    <select name="questions" id="options">
+
+                        <option value="3" class="noofoptions">3 questions</option>
+                        <option value="5" class="noofoptions">5 questions</option>
+                        <option value="8" class="noofoptions">8 questions</option>
+                        <option value="10" class="noofoptions">10 questions</option>
+                    </select>
+                </label>
+
+                <br>
+                <button id="start" disabled>Start</button>
+            </section>
+            
+        </div>
+        <div id="questionpage" hidden>
+            <h2>Select the most correct answer</h2>
+            <h3 id="score">Score :
+                <span id="count"></span>
+                
+            </h3>
+            
+            
+
+            <h3 id="questions">Question</h3>
+            <button value="1" class="options"></button>
+            <br>
+            <button value="2" class="options"></button>
+            <br>
+            <button value="3" class="options"></button>
+            <br>
+            <button value="4" class="options"></button>
+            <br>
+
+            <button id="next">Next</button>
+            <button id="backpage">Back to Rule Page</button>
+        </div>
+    </div>
+
+
+</body>
+<script src="script.js"></script>
+
+</html>
